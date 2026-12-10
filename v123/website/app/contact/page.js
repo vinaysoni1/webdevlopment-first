@@ -1,6 +1,6 @@
 import React from 'react'
 
-const page = () => {
+const Conatact = () => {
   return (
     <div>
      this is a  contact
@@ -8,4 +8,8 @@ const page = () => {
   )
 }
 
-export default page
+export default Conatact
+export const metadata = {
+  title: "Conatact Facebook - Connect the World",
+  description: "This is a Conatact Facebook",
+};
