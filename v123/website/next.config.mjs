@@ -12,6 +12,8 @@ const nextConfig = {
       },
     },
   },
+
+  // image  hosting
    images: {
     remotePatterns: [
       {
