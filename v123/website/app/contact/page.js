@@ -1,9 +1,13 @@
 import React from 'react'
+import Script from 'next/script'
 
 const Conatact = () => {
   return (
     <div>
-     this is a  contact
+      <Script>
+        {`alert("Welcome to contact page");`}
+      </Script>
+      this is a  contact
     </div>
   )
 }
