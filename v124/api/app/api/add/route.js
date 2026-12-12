@@ -1,4 +1,3 @@
-
 export async function POST(request) {
   const data = await request.json();
 
@@ -9,3 +8,9 @@ export async function POST(request) {
     data: data
   });
 }
+
+// 1. GET – Fetch data from API.
+// 2. POST – Send data to API.
+// 3. PUT – Update existing data.
+// 4. PATCH – Partially update data.
+// 5. DELETE – Delete data.
